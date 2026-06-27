@@ -16,6 +16,7 @@
   home.packages = with pkgs; [
     home-manager
     gh
+    imagemagick
     jdk
     texlive.combined.scheme-full
     unzip
