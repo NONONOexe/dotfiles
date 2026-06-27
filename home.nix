@@ -20,6 +20,7 @@
     imagemagick
     jdk
     texlive.combined.scheme-full
+    tree
     unzip
     uv
     zip
