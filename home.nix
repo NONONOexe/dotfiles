@@ -16,6 +16,7 @@
   home.packages = with pkgs; [
     home-manager
     gh
+    ghostscript
     imagemagick
     jdk
     texlive.combined.scheme-full
