@@ -17,8 +17,13 @@
     shellAliases = {
       hms  = "home-manager switch --flake ~/dotfiles#nononoexe";
       cls  = "clear";
-      open = "explorer.exe";
     };
+    initExtra = ''
+      open() {
+        local target="''${1:-.}"
+        explorer.exe "''${target%/}"
+      }
+    '';
   };
 
   programs.direnv = {
