@@ -20,8 +20,7 @@
     };
     initExtra = ''
       open() {
-        local target="''${1:-.}"
-        explorer.exe "''${target%/}"
+        explorer.exe "$(wslpath -w "''${1:-.}")"
       }
     '';
   };
