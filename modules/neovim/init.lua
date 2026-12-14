@@ -17,7 +17,11 @@ wk.add({
 })
 
 -- gruvbox-nvim: color scheme
-require('gruvbox').setup{}
+require('gruvbox').setup({
+  italic = {
+    strings = false,
+  },
+})
 vim.cmd('colorscheme gruvbox')
 
 -- blink.cmp: completion engine
