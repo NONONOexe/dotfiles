@@ -22,6 +22,12 @@
       open() {
         explorer.exe "$(wslpath -w "''${1:-.}")"
       }
+
+      ghc() {
+        gh repo list "''${1:-NONONOexe}" --limit 1000 --json nameWithOwner -q '.[].nameWithOwner' \
+          | fzf --query "$2" \
+          | xargs -r gh repo clone
+      }
     '';
   };
 
@@ -41,6 +47,10 @@
   };
 
   programs.zoxide = {
+    enable = true;
+  };
+
+  programs.fzf = {
     enable = true;
   };
 }
